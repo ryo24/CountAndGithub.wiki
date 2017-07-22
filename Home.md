@@ -1,7 +1,7 @@
 # アプリの開発計画
 
 ## 全体のUIと機能イメージ
-![UI全体図](https://drive.google.com/file/d/0Bxbf-9ww5Q3vUDVyNE9jNkdfODQ/view?usp=sharing)
+![UI全体図](wiki/images/UIProto.png)
 
 ## やりたいこと
 - カウントアプリの機能追加
